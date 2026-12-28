@@ -377,7 +377,7 @@
         <p class="muted" style="font-size:10px; margin:4px 0 0;">Kalshi only has a party-control market for this race, not a per-candidate one.</p>
         
             <div style="height:100px; margin-top:6px;"><canvas id="kalshi_chart_AK_SEN"></canvas></div>
-            <script id="kalshi_chart_AK_SEN-data" type="application/json">{"labels": ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18"], "datasets": [{"label": "Republican", "data": [32.0, 32.0, 31.0, 30.0, 28.999999999999996, 31.0, 8.1, 4.5, 3.5999999999999996, 2.5, 3.0, 2.8000000000000003, 2.3, 1.0, 0.8999999999999999, 0.6, 0.1, 0.3, 0.3, 0.1, 0.1], "borderColor": "#D85A30", "backgroundColor": "#D85A30", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}, {"label": "Democratic", "data": [68.0, 67.0, 69.0, 71.0, 72.0, 71.0, 91.3, 95.19999999999999, 96.89999999999999, 97.7, 97.3, 97.3, 97.8, 99.0, 99.4, 99.4, 99.8, 99.7, 99.9, 99.8, 99.9], "borderColor": "#378ADD", "backgroundColor": "#378ADD", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}]}</script>
+            <script id="kalshi_chart_AK_SEN-data" type="application/json">{"labels": ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18"], "datasets": [{"label": "Republican", "data": [32.0, 31.0, 30.0, 28.999999999999996, 31.0, 8.1, 4.5, 3.5999999999999996, 2.5, 3.0, 2.8000000000000003, 2.3, 1.0, 0.8999999999999999, 0.6, 0.1, 0.3, 0.3, 0.1, 0.1], "borderColor": "#D85A30", "backgroundColor": "#D85A30", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}, {"label": "Democratic", "data": [67.0, 69.0, 71.0, 72.0, 71.0, 91.3, 95.19999999999999, 96.89999999999999, 97.7, 97.3, 97.3, 97.8, 99.0, 99.4, 99.4, 99.8, 99.7, 99.9, 99.8, 99.9], "borderColor": "#378ADD", "backgroundColor": "#378ADD", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}]}</script>
             <script>
             (function() {
               var chartData = JSON.parse(document.getElementById("kalshi_chart_AK_SEN-data").textContent);
@@ -707,9 +707,30 @@
       
         <div class="spend-row">
           <span class="spend-committee">AMERICA ONE</span>
+          <span class="spend-candidate">Shoffner</span>
+          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
+          <span class="spend-amount">$7,720,190</span>
+        </div>
+        
+        <div class="spend-row">
+          <span class="spend-committee">AMERICA ONE</span>
           <span class="spend-candidate">Cotton</span>
           <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
           <span class="spend-amount">$1,256,200</span>
+        </div>
+        
+        <div class="spend-row">
+          <span class="spend-committee">ARKANSANS FOR DEMOCRACY AND JUSTICE</span>
+          <span class="spend-candidate">Shoffner</span>
+          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
+          <span class="spend-amount">$359,800</span>
+        </div>
+        
+        <div class="spend-row">
+          <span class="spend-committee">FREEDOM PROJECT USA</span>
+          <span class="spend-candidate">Shoffner</span>
+          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
+          <span class="spend-amount">$45,000</span>
         </div>
         
     </div>
@@ -842,47 +863,7 @@
       <p class="finance-source">Source: <a href="https://www.fec.gov/data/candidate/S0CO00575/" target="_blank" rel="noopener">Hickenlooper</a> &middot; <a href="https://www.fec.gov/data/candidate/S6CO00507/" target="_blank" rel="noopener">Baisley</a></p>
     </div>
     </div>
-        <div>
-    <div class="spending-section">
-      <p class="section-label">Outside spending (largest filings, not a complete total)</p>
-      
-        <div class="spend-row">
-          <span class="spend-committee">COMMON SENSE ACTION FUND</span>
-          <span class="spend-candidate">Hickenlooper</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$600,000</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">OUR FUTURE COLORADO</span>
-          <span class="spend-candidate">Hickenlooper</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$390,500</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE</span>
-          <span class="spend-candidate">Hickenlooper</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$29,508</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">DEMOCRATIC MESSAGING PROJECT</span>
-          <span class="spend-candidate">Hickenlooper</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$10,150</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">NEIGHBOR VOICES PAC</span>
-          <span class="spend-candidate">Hickenlooper</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$2,564</span>
-        </div>
-        
-    </div>
-    </div>
+        <div></div>
         <div>
     <div class="prediction-section">
       
@@ -1398,31 +1379,10 @@
         </div>
         
         <div class="spend-row">
-          <span class="spend-committee">THE GEORGIA WAY</span>
-          <span class="spend-candidate">Collins</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$13,100,996</span>
-        </div>
-        
-        <div class="spend-row">
           <span class="spend-committee">NO GOING BACK PAC INC.</span>
           <span class="spend-candidate">Ossoff</span>
           <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
           <span class="spend-amount">$8,188,303</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">LOWER COSTS NOW</span>
-          <span class="spend-candidate">Collins</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$6,386,306</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">NO GOING BACK PAC INC.</span>
-          <span class="spend-candidate">Collins</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$2,441,787</span>
         </div>
         
         <div class="spend-row">
@@ -1433,17 +1393,17 @@
         </div>
         
         <div class="spend-row">
-          <span class="spend-committee">NEW ENGAGEMENT PAC</span>
-          <span class="spend-candidate">Collins</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$2,055,789</span>
+          <span class="spend-committee">CARE IN ACTION PAC</span>
+          <span class="spend-candidate">Ossoff</span>
+          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
+          <span class="spend-amount">$451,817</span>
         </div>
         
         <div class="spend-row">
-          <span class="spend-committee">GEORGIA VALUES</span>
-          <span class="spend-candidate">Collins</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$1,728,800</span>
+          <span class="spend-committee">LOWER COSTS NOW</span>
+          <span class="spend-candidate">Ossoff</span>
+          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
+          <span class="spend-amount">$361,282</span>
         </div>
         
     </div>
@@ -1825,26 +1785,7 @@
       <p class="finance-source">Source: <a href="https://www.fec.gov/data/candidate/S8ID00092/" target="_blank" rel="noopener">Risch</a> &middot; <a href="https://www.fec.gov/data/candidate/S6ID00138/" target="_blank" rel="noopener">Roth</a></p>
     </div>
     </div>
-        <div>
-    <div class="spending-section">
-      <p class="section-label">Outside spending (largest filings, not a complete total)</p>
-      
-        <div class="spend-row">
-          <span class="spend-committee">WE THE PEOPLE IDAHO</span>
-          <span class="spend-candidate">Risch</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$77,355</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">GOA VICTORY FUND</span>
-          <span class="spend-candidate">Risch</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$9,152</span>
-        </div>
-        
-    </div>
-    </div>
+        <div></div>
         <div>
     <div class="prediction-section">
       
@@ -2706,47 +2647,7 @@
       <p class="finance-source">Source: <a href="https://www.fec.gov/data/candidate/S4MA00028/" target="_blank" rel="noopener">Markey</a> &middot; <a href="https://www.fec.gov/data/candidate/S4MA00358/" target="_blank" rel="noopener">Deaton</a></p>
     </div>
     </div>
-        <div>
-    <div class="spending-section">
-      <p class="section-label">Outside spending (largest filings, not a complete total)</p>
-      
-        <div class="spend-row">
-          <span class="spend-committee">ADVANCE PROGRESS</span>
-          <span class="spend-candidate">Markey</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$6,658,010</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">NRDC ACTION VOTES</span>
-          <span class="spend-candidate">Markey</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$74,858</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">COMMONWEALTH PROSPERITY FUND</span>
-          <span class="spend-candidate">Markey</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$61,500</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE</span>
-          <span class="spend-candidate">Markey</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$35,834</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">GIVEGREEN UNITED ACTION</span>
-          <span class="spend-candidate">Markey</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$80</span>
-        </div>
-        
-    </div>
-    </div>
+        <div></div>
         <div>
     <div class="prediction-section">
       
@@ -3506,7 +3407,7 @@
         
         
             <div style="height:100px; margin-top:6px;"><canvas id="kalshi_chart_MS_SEN"></canvas></div>
-            <script id="kalshi_chart_MS_SEN-data" type="application/json">{"labels": ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12"], "datasets": [{"label": "Scott Colom", "data": [12.0, 11.0, 12.0, 11.0, 14.000000000000002, 16.0, 8.799999999999999, 95.39999999999999, 97.3, 99.0, 98.6, 98.4, 98.5, 99.3, 99.9], "borderColor": "#378ADD", "backgroundColor": "#378ADD", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}, {"label": "Cindy Hyde-Smith", "data": [89.0, 89.0, 89.0, 89.0, 87.0, 84.0, 90.9, 4.8, 2.5, 0.7000000000000001, 1.7999999999999998, 1.4000000000000001, 1.7000000000000002, 0.8999999999999999, 0.1], "borderColor": "#D85A30", "backgroundColor": "#D85A30", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}]}</script>
+            <script id="kalshi_chart_MS_SEN-data" type="application/json">{"labels": ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12"], "datasets": [{"label": "Scott Colom", "data": [11.0, 12.0, 11.0, 14.000000000000002, 16.0, 8.799999999999999, 95.39999999999999, 97.3, 99.0, 98.6, 98.4, 98.5, 99.3, 99.9], "borderColor": "#378ADD", "backgroundColor": "#378ADD", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}, {"label": "Cindy Hyde-Smith", "data": [89.0, 89.0, 89.0, 87.0, 84.0, 90.9, 4.8, 2.5, 0.7000000000000001, 1.7999999999999998, 1.4000000000000001, 1.7000000000000002, 0.8999999999999999, 0.1], "borderColor": "#D85A30", "backgroundColor": "#D85A30", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}]}</script>
             <script>
             (function() {
               var chartData = JSON.parse(document.getElementById("kalshi_chart_MS_SEN-data").textContent);
@@ -8367,7 +8268,7 @@
         
         
             <div style="height:100px; margin-top:6px;"><canvas id="kalshi_chart_KS_GOV"></canvas></div>
-            <script id="kalshi_chart_KS_GOV-data" type="application/json">{"labels": ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13"], "datasets": [{"label": "Democratic party", "data": [28.999999999999996, 25.0, 27.0, 28.000000000000004, 31.0, 35.0, 91.0, 99.4, 99.4, 99.6, 99.5, 99.7, 99.7, 99.6, 99.9, 99.9], "borderColor": "#378ADD", "backgroundColor": "#378ADD", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}, {"label": "Republican party", "data": [74.0, 75.0, 74.0, 74.0, 70.0, 66.0, 9.1, 0.4, 0.2, 0.5, 0.4, 0.1, 0.2, 0.1, 0.1, 0.1], "borderColor": "#D85A30", "backgroundColor": "#D85A30", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}]}</script>
+            <script id="kalshi_chart_KS_GOV-data" type="application/json">{"labels": ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13"], "datasets": [{"label": "Democratic party", "data": [25.0, 27.0, 28.000000000000004, 31.0, 35.0, 91.0, 99.4, 99.4, 99.6, 99.5, 99.7, 99.7, 99.6, 99.9, 99.9], "borderColor": "#378ADD", "backgroundColor": "#378ADD", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}, {"label": "Republican party", "data": [75.0, 74.0, 74.0, 70.0, 66.0, 9.1, 0.4, 0.2, 0.5, 0.4, 0.1, 0.2, 0.1, 0.1, 0.1], "borderColor": "#D85A30", "backgroundColor": "#D85A30", "spanGaps": true, "tension": 0.2, "pointRadius": 0, "borderWidth": 2}]}</script>
             <script>
             (function() {
               var chartData = JSON.parse(document.getElementById("kalshi_chart_KS_GOV-data").textContent);
@@ -15586,13 +15487,6 @@
         </div>
         
         <div class="spend-row">
-          <span class="spend-committee">CLF</span>
-          <span class="spend-candidate">Mendoza</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$2,241,828</span>
-        </div>
-        
-        <div class="spend-row">
           <span class="spend-committee">VOTEVETS</span>
           <span class="spend-candidate">Ciscomani</span>
           <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
@@ -15618,20 +15512,6 @@
           <span class="spend-candidate">Ciscomani</span>
           <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
           <span class="spend-amount">$933,641</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">SAFETY & AFFORDABILITY PAC INC.</span>
-          <span class="spend-candidate">Mendoza</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$812,501</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">NO GOING BACK PAC INC.</span>
-          <span class="spend-candidate">Mendoza</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$806,616</span>
         </div>
         
     </div>
@@ -15932,38 +15812,38 @@
       <p class="section-label">Outside spending (largest filings, not a complete total)</p>
       
         <div class="spend-row">
-          <span class="spend-committee">CLF</span>
-          <span class="spend-candidate">Villegas</span>
+          <span class="spend-committee">HMP</span>
+          <span class="spend-candidate">Valadao</span>
           <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$3,440,887</span>
+          <span class="spend-amount">$12,031,899</span>
         </div>
         
         <div class="spend-row">
-          <span class="spend-committee">NATIONAL NURSES UNITED FOR PATIENT PROTECTION</span>
-          <span class="spend-candidate">Villegas</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$1,600,000</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">WORKING FAMILIES PARTY PAC</span>
-          <span class="spend-candidate">Villegas</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$1,569,651</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">NEW DEMOCRAT MAJORITY</span>
-          <span class="spend-candidate">Villegas</span>
+          <span class="spend-committee">GIFFORDS PAC</span>
+          <span class="spend-candidate">Valadao</span>
           <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$1,481,892</span>
+          <span class="spend-amount">$2,574,926</span>
         </div>
         
         <div class="spend-row">
-          <span class="spend-committee">BDA PAC</span>
-          <span class="spend-candidate">Villegas</span>
+          <span class="spend-committee">314 ACTION FUND</span>
+          <span class="spend-candidate">Valadao</span>
+          <span class="spend-stance" style="background:#F1EFE8;color:#888780;">mixed</span>
+          <span class="spend-amount">$1,400,000</span>
+        </div>
+        
+        <div class="spend-row">
+          <span class="spend-committee">HEALTH CARE SAVES LIVES</span>
+          <span class="spend-candidate">Valadao</span>
           <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$1,200,000</span>
+          <span class="spend-amount">$1,152,400</span>
+        </div>
+        
+        <div class="spend-row">
+          <span class="spend-committee">LCV VICTORY FUND</span>
+          <span class="spend-candidate">Valadao</span>
+          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
+          <span class="spend-amount">$998,583</span>
         </div>
         
     </div>
@@ -16093,68 +15973,7 @@
       <p class="finance-source">Source: <a href="https://www.fec.gov/data/candidate/H6CA48310/" target="_blank" rel="noopener">Wilpert</a> &middot; <a href="https://www.fec.gov/data/candidate/H6CA49128/" target="_blank" rel="noopener">Desmond</a></p>
     </div>
     </div>
-        <div>
-    <div class="spending-section">
-      <p class="section-label">Outside spending (largest filings, not a complete total)</p>
-      
-        <div class="spend-row">
-          <span class="spend-committee">HMP</span>
-          <span class="spend-candidate">Desmond</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$9,597,562</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">PROJECT 218</span>
-          <span class="spend-candidate">Wilpert</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$1,800,000</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">SERVING CA</span>
-          <span class="spend-candidate">Wilpert</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$1,223,919</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">HEALTH CARE SAVES LIVES</span>
-          <span class="spend-candidate">Desmond</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$1,183,400</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">EQUALITY PAC</span>
-          <span class="spend-candidate">Wilpert</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$951,653</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">ELECT DEMOCRATIC WOMEN</span>
-          <span class="spend-candidate">Wilpert</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$780,000</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">48TH ACCOUNTABILITY PROJECT</span>
-          <span class="spend-candidate">Desmond</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$682,357</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">HEALTH CARE SAVES LIVES</span>
-          <span class="spend-candidate">Wilpert</span>
-          <span class="spend-stance" style="background:#F1EFE8;color:#888780;">mixed</span>
-          <span class="spend-amount">$458,387</span>
-        </div>
-        
-    </div>
-    </div>
+        <div></div>
         <div></div>
         <div>
           <div class="polling-section">
@@ -16264,13 +16083,6 @@
       <p class="section-label">Outside spending (largest filings, not a complete total)</p>
       
         <div class="spend-row">
-          <span class="spend-committee">HMP</span>
-          <span class="spend-candidate">Evans</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$10,980,775</span>
-        </div>
-        
-        <div class="spend-row">
           <span class="spend-committee">CLF</span>
           <span class="spend-candidate">Rutinel</span>
           <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
@@ -16303,20 +16115,6 @@
           <span class="spend-candidate">Rutinel</span>
           <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
           <span class="spend-amount">$1,980,000</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">MAINSTREAM COLORADO FUND</span>
-          <span class="spend-candidate">Evans</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$883,823</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">CHC BOLD PAC</span>
-          <span class="spend-candidate">Evans</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$730,000</span>
         </div>
         
     </div>
@@ -16451,13 +16249,6 @@
       <p class="section-label">Outside spending (largest filings, not a complete total)</p>
       
         <div class="spend-row">
-          <span class="spend-committee">CLF</span>
-          <span class="spend-candidate">Bohannan</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$4,231,167</span>
-        </div>
-        
-        <div class="spend-row">
           <span class="spend-committee">SD 2026</span>
           <span class="spend-candidate">Miller-Meeks</span>
           <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
@@ -16479,20 +16270,6 @@
         </div>
         
         <div class="spend-row">
-          <span class="spend-committee">EVERYTOWN FOR GUN SAFETY VICTORY FUND (EVERYTOWN VICTORY FUND)</span>
-          <span class="spend-candidate">Bohannan</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$1,532,053</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">ONE FOR ALL COMMITTEE</span>
-          <span class="spend-candidate">Bohannan</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$723,666</span>
-        </div>
-        
-        <div class="spend-row">
           <span class="spend-committee">HMP</span>
           <span class="spend-candidate">Miller-Meeks</span>
           <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
@@ -16500,10 +16277,10 @@
         </div>
         
         <div class="spend-row">
-          <span class="spend-committee">NO GOING BACK PAC INC.</span>
-          <span class="spend-candidate">Bohannan</span>
+          <span class="spend-committee">LCV VICTORY FUND</span>
+          <span class="spend-candidate">Miller-Meeks</span>
           <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$662,627</span>
+          <span class="spend-amount">$493,000</span>
         </div>
         
     </div>
@@ -16799,68 +16576,7 @@
       <p class="finance-source">Source: <a href="https://www.fec.gov/data/candidate/H2IA03119/" target="_blank" rel="noopener">Nunn</a> &middot; <a href="https://www.fec.gov/data/candidate/H6IA03268/" target="_blank" rel="noopener">Garriott</a></p>
     </div>
     </div>
-        <div>
-    <div class="spending-section">
-      <p class="section-label">Outside spending (largest filings, not a complete total)</p>
-      
-        <div class="spend-row">
-          <span class="spend-committee">NO GOING BACK PAC INC.</span>
-          <span class="spend-candidate">Garriott</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$5,698,732</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">HMP</span>
-          <span class="spend-candidate">Nunn</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$3,987,825</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">CLF</span>
-          <span class="spend-candidate">Garriott</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$2,265,930</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E</span>
-          <span class="spend-candidate">Nunn</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$1,209,000</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">PROJECT 218</span>
-          <span class="spend-candidate">Garriott</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$996,157</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">WITH HONOR FUND III, INC.</span>
-          <span class="spend-candidate">Nunn</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$762,500</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">CFFE PAC</span>
-          <span class="spend-candidate">Garriott</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$758,850</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">ELECT DEMOCRATIC WOMEN</span>
-          <span class="spend-candidate">Nunn</span>
-          <span class="spend-stance" style="background:#FAECE7;color:#A33A2E;">oppose</span>
-          <span class="spend-amount">$597,476</span>
-        </div>
-        
-    </div>
-    </div>
+        <div></div>
         <div>
     <div class="prediction-section">
       
@@ -17436,26 +17152,7 @@
       <p class="finance-source">Source: <a href="https://www.fec.gov/data/candidate/H4MO05234/" target="_blank" rel="noopener">Cleaver</a></p>
     </div>
     </div>
-        <div>
-    <div class="spending-section">
-      <p class="section-label">Outside spending (largest filings, not a complete total)</p>
-      
-        <div class="spend-row">
-          <span class="spend-committee">AB PAC</span>
-          <span class="spend-candidate">Cleaver</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$234,887</span>
-        </div>
-        
-        <div class="spend-row">
-          <span class="spend-committee">SIERRA CLUB INDEPENDENT ACTION</span>
-          <span class="spend-candidate">Cleaver</span>
-          <span class="spend-stance" style="background:#EAF3DE;color:#3B6D11;">support</span>
-          <span class="spend-amount">$10</span>
-        </div>
-        
-    </div>
-    </div>
+        <div></div>
         <div></div>
         <div>
           <div class="polling-section">
@@ -21160,7 +20857,7 @@
     
   </div>
 
-  <p class="generated">Site generated Dec 27, 2026 12:20 PM ET</p>
+  <p class="generated">Site generated Dec 28, 2026 4:22 PM ET</p>
 </div>
 <script>
   document.querySelectorAll(".tab-btn").forEach(function(btn) {
